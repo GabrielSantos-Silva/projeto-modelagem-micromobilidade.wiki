@@ -339,3 +339,63 @@ O sistema deve operar em conformidade com as regulamentações municipais de tra
 ## RN18 — Histórico de viagens
 
 O sistema deve manter armazenado o histórico de viagens realizadas pelos usuários e veículos.
+
+## **Requisitos Não Funcionais (RNF)**
+
+## RNF01 — Segurança no processamento de pagamentos
+
+O sistema deve garantir segurança no processamento de pagamentos realizados pelos usuários.
+
+---
+
+## RNF02 — Monitoramento em tempo real
+
+O sistema deve permitir monitoramento em tempo real da localização e estado dos veículos.
+
+---
+
+## RNF03 — Precisão da localização GPS
+
+O sistema deve garantir precisão adequada na validação da localização dos veículos.
+
+---
+
+## RNF04 — Conformidade com regulamentações municipais
+
+O sistema deve operar de acordo com as regulamentações municipais de mobilidade urbana.
+
+---
+
+## RNF05 — Disponibilidade do sistema
+
+O sistema deve permanecer disponível para utilização dos usuários durante sua operação.
+
+---
+
+## RNF06 — Integração com serviços externos
+
+O sistema deve permitir integração com gateways de pagamento e serviços de localização.
+
+---
+
+## RNF07 — Atualização contínua de dados
+
+As informações de localização e estado dos veículos devem ser atualizadas continuamente durante a utilização do sistema.
+
+---
+
+## RNF08 — Escalabilidade
+
+O sistema deve suportar operação em múltiplos municípios e expansão da frota de veículos.
+
+---
+
+## RNF09 — Confiabilidade das informações
+
+O sistema deve garantir integridade e consistência das informações registradas.
+
+---
+
+## RNF10 — Desempenho do sistema
+
+O sistema deve processar operações de reserva, desbloqueio e pagamento em tempo adequado para o usuário.
