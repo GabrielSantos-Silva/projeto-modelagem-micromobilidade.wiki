@@ -11,8 +11,11 @@ Descrevem as funcionalidades e serviços que o sistema deve oferecer aos usuári
 Exemplos:
 
 Reserva de veículos
+
 Processamento de pagamentos
+
 Monitoramento de localização
+
 Gerenciamento da frota
 
 **Regras de Negócio (RN)**
@@ -22,8 +25,11 @@ Definem restrições, políticas e condições específicas do domínio da aplic
 Exemplos:
 
 Tempo máximo de reserva
+
 Descontos acadêmicos
+
 Controle automático de estados
+
 Restrições de estacionamento
 
 **Requisitos Não Funcionais (RNF)**
@@ -33,6 +39,9 @@ Representam restrições e características de qualidade relacionadas ao funcion
 Exemplos:
 
 Segurança no processamento de pagamentos
+
 Monitoramento em tempo real
+
 Precisão da localização GPS
+
 Conformidade com regulamentações municipais
