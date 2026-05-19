@@ -1,8 +1,8 @@
-Os requisitos do sistema têm como objetivo identificar, organizar e documentar as funcionalidades, restrições e regras de negócio da aplicação de micromobilidade urbana.
+Os requisitos do sistema têm como objetivo identificar e organizar todas as funcionalidades, restrições e regras de negócio descritas no enunciado do projeto.
 
-A definição dos requisitos permite compreender o domínio do problema e serve como base para a construção dos diagramas UML e da modelagem orientada a objetos desenvolvida ao longo do projeto.
+Sua definição permite garantir que nenhum detalhe solicitado no PDF seja ignorado durante o desenvolvimento da modelagem UML e da estrutura orientada a objetos do sistema.
 
-Os requisitos também auxiliam na validação da modelagem, garantindo que todas as funcionalidades descritas no enunciado sejam representadas corretamente no sistema.
+Além disso, os requisitos servem como base para a construção e validação dos diagramas desenvolvidos ao longo do projeto.
 
 **Requisitos Funcionais (RF)**
 
@@ -10,13 +10,13 @@ Descrevem as funcionalidades e serviços que o sistema deve oferecer aos usuári
 
 Exemplos:
 
-Reserva de veículos
+- Reserva de veículos
 
-Processamento de pagamentos
+- Processamento de pagamentos
 
-Monitoramento de localização
+- Monitoramento de localização
 
-Gerenciamento da frota
+- Gerenciamento da frota
 
 **Regras de Negócio (RN)**
 
@@ -24,13 +24,13 @@ Definem restrições, políticas e condições específicas do domínio da aplic
 
 Exemplos:
 
-Tempo máximo de reserva
+- Tempo máximo de reserva
 
-Descontos acadêmicos
+- Descontos acadêmicos
 
-Controle automático de estados
+- Controle automático de estados
 
-Restrições de estacionamento
+- Restrições de estacionamento
 
 **Requisitos Não Funcionais (RNF)**
 
@@ -38,10 +38,10 @@ Representam restrições e características de qualidade relacionadas ao funcion
 
 Exemplos:
 
-Segurança no processamento de pagamentos
+- Segurança no processamento de pagamentos
 
-Monitoramento em tempo real
+- Monitoramento em tempo real
 
-Precisão da localização GPS
+- Precisão da localização GPS
 
-Conformidade com regulamentações municipais
+- Conformidade com regulamentações municipais
