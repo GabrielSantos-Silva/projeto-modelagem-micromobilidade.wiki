@@ -210,3 +210,132 @@ O sistema deve integrar-se com gateways externos responsáveis pelo processament
 
 O sistema deve armazenar o histórico completo das viagens realizadas pelos usuários.
 
+## **Regras de Negócio (RN)**
+
+## RN01 — Tempo máximo de reserva
+
+A reserva de um veículo deve expirar automaticamente após 5 minutos caso o desbloqueio não seja realizado.
+
+---
+
+## RN02 — Incentivo por alta demanda
+
+Usuários que devolverem veículos em estações de alta demanda devem receber créditos para futuras viagens.
+
+---
+
+## RN03 — Desconto acadêmico
+
+Estudantes e professores devem receber 20% de desconto no valor por minuto da corrida mediante comprovação de vínculo acadêmico.
+
+---
+
+## RN04 — Pacote Bronze
+
+Usuários do pacote Bronze não possuem descontos na corrida.
+
+---
+
+## RN05 — Pacote Prata
+
+Usuários do pacote Prata possuem 50% de desconto na taxa de desbloqueio.
+
+---
+
+## RN06 — Pacote Ouro
+
+Usuários do pacote Ouro devem receber:
+
+- 100% de desconto na taxa de desbloqueio
+OU
+- 50% de desconto no valor por minuto
+
+O sistema deve aplicar automaticamente a opção mais vantajosa para o cliente.
+
+---
+
+## RN07 — Estacionamento permitido
+
+A viagem só poderá ser encerrada caso o veículo esteja estacionado em uma área permitida.
+
+---
+
+## RN08 — Bateria crítica
+
+Veículos com bateria inferior a 10% devem ser automaticamente sinalizados para recolhimento ou manutenção.
+
+---
+
+## RN09 — Atualização periódica de GPS
+
+A posição GPS do veículo deve ser atualizada periodicamente durante a viagem.
+
+---
+
+## RN10 — Controle automático de estados
+
+O sistema deve atualizar automaticamente o estado do veículo conforme sua utilização.
+
+Estados possíveis:
+
+- Disponível
+- Reservado
+- Em Uso
+- Manutenção
+- Bateria Crítica
+- Recolhido
+
+---
+
+## RN11 — Limite de velocidade
+
+O sistema deve limitar eletronicamente a velocidade do veículo em zonas silenciosas, parques ou áreas restritas.
+
+---
+
+## RN12 — Tarifação por município
+
+Os valores das corridas devem variar conforme o município de operação.
+
+---
+
+## RN13 — Tarifação por tipo de veículo
+
+Os valores das corridas devem variar conforme o tipo do veículo:
+
+- Bicicleta
+- Patinete Elétrico
+
+---
+
+## RN14 — Necessidade de validação GPS
+
+O encerramento da viagem deve depender da validação da localização GPS do veículo.
+
+---
+
+## RN15 — Geração automática de ordens de serviço
+
+O sistema deve gerar automaticamente ordens de serviço para veículos:
+
+- com bateria crítica
+- reportados com defeito
+- parados por longos períodos
+
+---
+
+## RN16 — Monitoramento contínuo da frota
+
+A equipe operacional deve conseguir monitorar os veículos em tempo real.
+
+---
+
+## RN17 — Conformidade municipal
+
+O sistema deve operar em conformidade com as regulamentações municipais de transporte.
+
+---
+
+## RN18 — Histórico de viagens
+
+O sistema deve manter armazenado o histórico de viagens realizadas pelos usuários e veículos.
