@@ -46,6 +46,8 @@ Exemplos:
 
 - Conformidade com regulamentações municipais
 
+## **Requisitos Funcionais (RF)**
+
 ## RF01 — Consultar veículos disponíveis
 
 O sistema deve permitir que usuários visualizem veículos disponíveis no mapa em tempo real.
