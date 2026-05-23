@@ -12,4 +12,4 @@
 
 ## **UC04 — Encerrar Viagem**
 
-<img width="489" height="755" alt="image" src="https://github.com/user-attachments/assets/bdedbcfa-290d-49bc-98af-93a455cc8ccf" />
+<img width="485" height="747" alt="DiagramaDeSequenciaUC04 drawio" src="https://github.com/user-attachments/assets/2d8a5f66-0e7c-46c9-9741-56c87fe5242a" />
