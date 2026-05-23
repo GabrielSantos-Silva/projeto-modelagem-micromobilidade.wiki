@@ -1,5 +1,9 @@
 ## Diagrama Casos de Uso
 
+O Diagrama de Casos de Uso representa as principais interações entre os atores do sistema e as funcionalidades disponibilizadas pela aplicação de micromobilidade urbana.
+
+Os casos de uso foram definidos com base nos requisitos funcionais, regras de negócio e requisitos não funcionais descritos no projeto.
+
 <img width="550" height="745" alt="image" src="https://github.com/user-attachments/assets/ea865498-7b7d-4a20-a48d-3050af9539f3" />
 
 
