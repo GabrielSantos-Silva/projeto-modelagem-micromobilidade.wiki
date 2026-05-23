@@ -30,3 +30,8 @@
 
 <img width="485" height="747" alt="DiagramaDeSequenciaUC08 drawio" src="https://github.com/user-attachments/assets/eb95aa4e-0601-4217-8e9b-78c0271cc210" />
 
+## **UC09 — Gerar Relatórios Operacionais**
+
+<img width="485" height="747" alt="DiagramaDeSequenciaUC09 drawio" src="https://github.com/user-attachments/assets/d5e8e57d-733a-4dcf-9d66-07aa76fa9723" />
+
+
