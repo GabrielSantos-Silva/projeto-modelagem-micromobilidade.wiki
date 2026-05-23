@@ -1,6 +1,6 @@
 ## Diagrama de Classes 
 
-<img width="2051" height="650" alt="DiagramaDeClassesDoProjeto2Final2 drawio (1)" src="https://github.com/user-attachments/assets/d9dfd0d6-0c77-455f-ba43-5e33f149d1b7" />
+<img width="1500" height="500" alt="DiagramaDeClassesDoProjeto2Final2 drawio (1)" src="https://github.com/user-attachments/assets/d9dfd0d6-0c77-455f-ba43-5e33f149d1b7" />
 
 ## **Documentação — Diagrama de Classes**
 
