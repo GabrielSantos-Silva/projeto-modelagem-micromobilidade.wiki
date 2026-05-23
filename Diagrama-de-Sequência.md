@@ -13,3 +13,7 @@
 ## **UC04 — Encerrar Viagem**
 
 <img width="485" height="747" alt="DiagramaDeSequenciaUC04 drawio" src="https://github.com/user-attachments/assets/2d8a5f66-0e7c-46c9-9741-56c87fe5242a" />
+
+## **UC05 — Processar Pagamento**
+
+<img width="485" height="747" alt="DiagramaDeSequenciaUC05 drawio" src="https://github.com/user-attachments/assets/b6f933d7-82ca-40c1-9426-a916932cf357" />
