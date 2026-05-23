@@ -36,7 +36,7 @@
 
 ## **Informações sobre cada Diagrama**
 
-## **UC01 — Consultar Veículos Disponíveis**
+## **Informações: UC01 — Consultar Veículos Disponíveis**
 
 **Documentação**
 
@@ -69,7 +69,7 @@ Permitir que o usuário visualize os veículos disponíveis na plataforma, inclu
 1. O sistema identifica bateria crítica.
 2. O veículo altera seu estado operacional.
 
-## **UC02 — Reservar Veículo**
+## **Informações: UC02 — Reservar Veículo**
 
 **Documentação**
 
@@ -106,7 +106,7 @@ Permitir que o usuário realize a reserva temporária de um veículo disponível
 1. O sistema expira automaticamente a reserva.
 2. O veículo retorna ao estado disponível.
 
-## **UC03 — Desbloquear Veículo**
+## **Informações: UC03 — Desbloquear Veículo**
 
 **Documentação**
 
@@ -142,7 +142,7 @@ Permitir que o usuário desbloqueie um veículo e inicie uma viagem.
 **Veículo Indisponível**
 1. O sistema altera o estado do veículo para indisponível.
 
-## **UC04 — Encerrar Viagem**
+## **Informações: UC04 — Encerrar Viagem**
 
 **Documentação**
 
@@ -186,7 +186,7 @@ Permitir que o usuário finalize uma viagem e realize o processamento do pagamen
 1. O sistema valida o pagamento.
 2. O pagamento é recusado.
 
-## **UC05 — Processar Pagamento**
+## **Informações: UC05 — Processar Pagamento**
 
 **Documentação**
 
@@ -222,7 +222,7 @@ Permitir o processamento do pagamento relacionado à viagem realizada.
 **Pagamento Inválido**
 1. O sistema identifica falha na validação do pagamento.
 
-## **UC06 — Monitorar Frota em Tempo Real**
+## **Informações: UC06 — Monitorar Frota em Tempo Real**
 
 **Documentação**
 
@@ -255,7 +255,7 @@ Permitir o monitoramento contínuo da frota em operação.
 1. O veículo altera seu estado operacional.
 2. O sistema gera uma ordem de serviço.
 
-## **UC07 — Gerenciar Manutenção**
+## **Informações: UC07 — Gerenciar Manutenção**
 
 **Documentação**
 
@@ -286,7 +286,7 @@ Permitir o gerenciamento das ordens de manutenção dos veículos.
 **Manutenção Concluída**
 1. O estado do veículo é atualizado após a manutenção.
 
-## **UC08 — Gerenciar Frota**
+## **Informações: UC08 — Gerenciar Frota**
 
 **Documentação**
 
@@ -317,7 +317,7 @@ Permitir o gerenciamento operacional da frota e das zonas operacionais.
 **Velocidade Excedida**
 1. O sistema reaplica o limite de velocidade do veículo.
 
-## **UC09 — Gerar Relatórios Operacionais**
+## **Informações: UC09 — Gerar Relatórios Operacionais**
 
 **Documentação**
 
