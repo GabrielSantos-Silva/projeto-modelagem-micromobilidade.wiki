@@ -17,3 +17,16 @@
 ## **UC05 — Processar Pagamento**
 
 <img width="485" height="747" alt="DiagramaDeSequenciaUC05 drawio" src="https://github.com/user-attachments/assets/b6f933d7-82ca-40c1-9426-a916932cf357" />
+
+## **UC06 — Monitorar Frota em Tempo Real**
+
+<img width="485" height="747" alt="DiagramaDeSequenciaUC06 drawio" src="https://github.com/user-attachments/assets/c9b6ea50-c549-4982-bf83-21e9b2a9af5f" />
+
+## **UC07 — Gerenciar Manutenção**
+
+<img width="485" height="747" alt="DiagramaDeSequenciaUC07 drawio" src="https://github.com/user-attachments/assets/8a0e5951-a7bd-4a31-b9bd-cff3746f2d1b" />
+
+## **UC08 — Gerenciar Frota**
+
+<img width="485" height="747" alt="DiagramaDeSequenciaUC08 drawio" src="https://github.com/user-attachments/assets/eb95aa4e-0601-4217-8e9b-78c0271cc210" />
+
