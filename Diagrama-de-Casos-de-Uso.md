@@ -1,4 +1,4 @@
-## UC-01: CONSULTAR VEÍCULOS DISPONÍVEIS
+## UC-01: Consultar Veículos Disponíveis
 
 **Identificação**
 UC-01: Consultar Veículos Disponíveis
@@ -31,7 +31,7 @@ Usuário.
 - Falha de localização:
 - O sistema informa indisponibilidade temporária dos serviços de localização.
 
-## UC-02: RESERVAR VEÍCULO
+## UC-02: Reservar Veículo
 
 **Identificação**
 UC-02: Reservar Veículo
@@ -64,7 +64,7 @@ Usuário.
 - O sistema cancela automaticamente a reserva.
 - O veículo retorna ao estado “Disponível”.
 
-## UC-03: DESBLOQUEAR VEÍCULO
+## UC-03: Desbloquear Veículo
 
 **Identificação**
 UC-03: Desbloquear Veículo
@@ -99,7 +99,7 @@ Usuário.
 - Veículo indisponível:
 - O sistema informa indisponibilidade do veículo.
 
-## UC-04: ENCERRAR VIAGEM
+## UC-04: Encerrar Viagem
 
 **Identificação**
 UC-04: Encerrar Viagem
@@ -136,7 +136,7 @@ Usuário.
 - Falha na validação GPS:
 - O sistema informa erro na validação da localização.
 
-## UC-05: PROCESSAR PAGAMENTO
+## UC-05: Processar Pagamento
 
 **Identificação**
 UC-05: Processar Pagamento
@@ -170,7 +170,7 @@ Usuário e Gateway de Pagamento.
 - Falha de comunicação com gateway:
 - O sistema informa indisponibilidade temporária do serviço.
 
-## UC-06: MONITORAR FROTA EM TEMPO REAL
+## UC-06: Monitorar Frota em Tempo Real
 
 **Identificação**
 UC-06: Monitorar Frota em Tempo Real
@@ -201,7 +201,7 @@ Equipe Operacional.
 - Veículo com bateria crítica:
 - O sistema sinaliza necessidade de manutenção ou recolhimento.
 
-## UC-07: GERENCIAR MANUTENÇÃO
+## UC-07: Gerenciar Manutenção
 
 **Identificação**
 UC-07: Gerenciar Manutenção
@@ -230,7 +230,7 @@ Equipe Operacional.
 - Falha na geração da ordem:
 - O sistema informa erro no registro da manutenção.
 
-## UC-08: GERENCIAR FROTA
+## UC-08: Gerenciar Frota
 
 **Identificação**
 UC-08: Gerenciar Frota
@@ -258,7 +258,7 @@ Administrador.
 - Dados inválidos:
 - O sistema informa inconsistências no cadastro.
 
-## UC-09: GERAR RELATÓRIOS OPERACIONAIS
+## UC-09: Gerar Relatórios Operacionais
 
 **Identificação**
 UC-09: Gerar Relatórios Operacionais
