@@ -10,3 +10,6 @@
 
 <img width="485" height="747" alt="image" src="https://github.com/user-attachments/assets/1e4d2f6d-43b8-4d7c-906d-faaedeabc262" />
 
+## **UC04 — Encerrar Viagem**
+
+<img width="489" height="755" alt="image" src="https://github.com/user-attachments/assets/bdedbcfa-290d-49bc-98af-93a455cc8ccf" />
