@@ -30,7 +30,7 @@ Representa os usuários da plataforma responsáveis pela utilização dos veícu
 Um usuário pode possuir várias reservas.
 Um usuário pode realizar várias viagens.
 
-##**Classe: Veiculo**
+## **Classe: Veiculo**
 
 **Descrição**
 Representa os veículos de micromobilidade disponibilizados na plataforma.
@@ -58,7 +58,7 @@ Um veículo pode participar de várias viagens.
 Um veículo pode possuir várias ordens de serviço.
 Um veículo pertence a uma zona operacional.
 
-##**Classe: Reserva**
+## **Classe: Reserva**
 
 **Descrição**
 Representa o processo de reserva temporária de um veículo pelo usuário.
@@ -78,7 +78,7 @@ Representa o processo de reserva temporária de um veículo pelo usuário.
 Uma reserva pertence a um usuário.
 Uma reserva está associada a um veículo.
 
-##**Classe: Viagem**
+## **Classe: Viagem**
 
 **Descrição**
 Representa a utilização do veículo durante uma corrida realizada pelo usuário.
@@ -103,7 +103,7 @@ Uma viagem utiliza um veículo.
 Uma viagem possui um pagamento associado.
 Um relatório pode conter várias viagens.
 
-##**Classe: Pagamento**
+## **Classe: Pagamento**
 
 **Descrição**
 Representa o processamento financeiro relacionado às viagens realizadas na plataforma.
@@ -122,7 +122,7 @@ Representa o processamento financeiro relacionado às viagens realizadas na plat
 **Relacionamentos**
 Um pagamento está associado a uma viagem.
 
-##**Classe: OrdemServico**
+## **Classe: OrdemServico**
 
 **Descrição**
 Representa as ordens de manutenção geradas para os veículos da plataforma.
@@ -140,7 +140,7 @@ Representa as ordens de manutenção geradas para os veículos da plataforma.
 **Relacionamentos**
 Uma ordem de serviço pertence a um veículo.
 
-##**Classe: ZonaOperacional**
+## **Classe: ZonaOperacional**
 
 **Descrição**
 Representa as zonas operacionais e áreas permitidas para circulação e estacionamento dos veículos.
@@ -157,7 +157,7 @@ Representa as zonas operacionais e áreas permitidas para circulação e estacio
 **Relacionamentos**
 Uma zona operacional pode possuir vários veículos.
 
-##**Classe: Relatorio**
+## **Classe: Relatorio**
 
 **Descrição**
 Representa os relatórios operacionais gerados pelo sistema com base nos dados de utilização da plataforma.
