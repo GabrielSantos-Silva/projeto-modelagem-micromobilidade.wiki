@@ -1,5 +1,6 @@
 ## Diagrama Casos de Uso
 
+<img width="550" height="745" alt="image" src="https://github.com/user-attachments/assets/ea865498-7b7d-4a20-a48d-3050af9539f3" />
 
 
 ## UC-01: Consultar Veículos Disponíveis
