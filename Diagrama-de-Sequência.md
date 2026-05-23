@@ -1,3 +1,7 @@
 ## **UC01 — Consultar Veículos Disponíveis**
 
 <img width="755" height="703" alt="image" src="https://github.com/user-attachments/assets/71160a22-3e80-4f71-9b93-69659f99a014" />
+
+## **UC02 — Reservar Veículo**
+
+<img width="755" height="703" alt="image" src="https://github.com/user-attachments/assets/64ddbbb3-a589-46a6-b887-42d263062cd6" />
